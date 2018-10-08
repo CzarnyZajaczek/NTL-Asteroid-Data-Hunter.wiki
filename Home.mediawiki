@@ -12,20 +12,21 @@ I have added some debug printf's to Source Code/algo/linux/main.cpp, and redirec
 
 Crashes at:
 
-'main.cpp:doTest()
-'->int v = my.testingData(ID, W, H, image[0], header[0], wcs[0],
-'                                         image[1], header[1], wcs[1],
-'                                         image[2], header[2], wcs[2],
-'                                         image[3], header[3], wcs[3]);
-'alg1_psyho.h:testingData()
-'->VVF features = extractAllFeatures(series, frames);
-'alg1_psyho.h:extractAllFeatures()
-'->computeLayers(series, frames, star, dark, tstar, mov);
-'alg1_psyho.h:computeLayers()
-'->for (int i=0; i<H; i++) {
-'# first of two loop, NOT inside "for (int f=0; f<FRAMES; f++) {"
-'# i reached 1099 of H=4096 iterations
-
+<pre>
+main.cpp:doTest()
+->int v = my.testingData(ID, W, H, image[0], header[0], wcs[0],
+                                         image[1], header[1], wcs[1],
+                                         image[2], header[2], wcs[2],
+                                         image[3], header[3], wcs[3]);
+alg1_psyho.h:testingData()
+->VVF features = extractAllFeatures(series, frames);
+alg1_psyho.h:extractAllFeatures()
+->computeLayers(series, frames, star, dark, tstar, mov);
+alg1_psyho.h:computeLayers()
+->for (int i=0; i<H; i++) {
+# first of two loop, NOT inside "for (int f=0; f<FRAMES; f++) {"
+# i reached 1099 of H=4096 iterations
+</pre>
 
 Memory usage:
 java part=2,2GB (checked at beginning of test)
