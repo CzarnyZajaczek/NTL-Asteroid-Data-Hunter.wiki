@@ -24,7 +24,7 @@ alg1_psyho.h:extractAllFeatures()
 ->computeLayers(series, frames, star, dark, tstar, mov);
 alg1_psyho.h:computeLayers()
 ->for (int i=0; i<H; i++) {
-# first of two loop, NOT inside "for (int f=0; f<FRAMES; f++) {"
+# first of two loops, NOT inside "for (int f=0; f<FRAMES; f++) {"
 # i reached 1099 of H=4096 iterations
 </pre>
 
