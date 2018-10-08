@@ -30,9 +30,9 @@ alg1_psyho.h:computeLayers()
 </pre>
 
 Memory usage:
-java part=2,2GB (checked at beginning of test)
-web browser=200MB (checked at beginning of test)
-detector=about 2GB (checked when it crashed, I was able to check this value in system monitor since applications were slowed down due to use swap)
+* java part=2,2GB (checked at beginning of test)
+* web browser=200MB (checked at beginning of test)
+* detector=about 2GB (checked when it crashed, I was able to check this value in system monitor since applications were slowed down due to use swap)
 
 First I have calculated memory requirement for detector as 2GB*4=8GB, but there is second similar "for" loop in this application, so it may need 2x higher amount of memory (16GB). For this part of application it is expected that RAM reported by system monitor is really used, memory requirement for rest parts of application is either:
 * 2,2GB+200MB = about 2,5GB (as reported by system monitor)
