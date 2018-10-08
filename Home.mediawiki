@@ -1,0 +1,7 @@
+
+
+== Memory requirements ==
+
+RAM required to succesfully run this program is estimated to about 18,5GB (this is in case of astronomic images with size 4110x4096 - ie. test images for this program).
+
+If you have not enough RAM, it will fail at 70% processing.
