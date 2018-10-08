@@ -1,7 +1,41 @@
 
-
 == Memory requirements ==
 
-RAM required to succesfully run this program is estimated to about 18,5GB (this is in case of astronomic images with size 4110x4096 - ie. test images for this program).
-
+Recommended minimum RAM size for this program is 17,5GB - 18,5GB.
 If you have not enough RAM, it will fail at 70% processing.
+
+=== Results of test on system with 1GB RAM and 2,5GB swap ===
+
+I have tested Linux version of this program with sample images (which have size 4110x4096px) on system with 1 GB RAM and 2,5 GB swap.
+I have set Opera 12.16 as default system browser as it uses less memory than most modern browsers and most modern web pages work properly on this version (except for SSL encryption, which is not needed anyway in this case).
+I have added some debug printf's to Source Code/algo/linux/main.cpp, and redirected output to file when running application.
+
+Crashes at:
+
+main.cpp:doTest()
+->int v = my.testingData(ID, W, H, image[0], header[0], wcs[0],
+                                         image[1], header[1], wcs[1],
+                                         image[2], header[2], wcs[2],
+                                         image[3], header[3], wcs[3]);
+alg1_psyho.h:testingData()
+->VVF features = extractAllFeatures(series, frames);
+alg1_psyho.h:extractAllFeatures()
+->computeLayers(series, frames, star, dark, tstar, mov);
+alg1_psyho.h:computeLayers()
+->for (int i=0; i<H; i++) {
+# first of two loop, NOT inside "for (int f=0; f<FRAMES; f++) {"
+# i reached 1099 of H=4096 iterations
+
+
+Memory usage:
+java part=2,2GB (checked at beginning of test)
+web browser=200MB (checked at beginning of test)
+detector=about 2GB (checked when it crashed, I was able to check this value in system monitor since applications were slowed down due to use swap)
+
+First I have calculated memory requirement for detector as 2GB*4=8GB, but there is second similar "for" loop in this application, so it may need 2x higher amount of memory (16GB). For this part of application it is expected that RAM reported by system monitor is really used, memory requirement for rest parts of application is either:
+* 2,2GB+200MB = about 2,5GB (as reported by system monitor)
+* or total memory size (RAM+swap = 1GB+2,5GB=3,5GB) - 2GB used by detector = 1,5GB
+
+Estimated memory requirement is: 
+* 16GB+1,5GB = 17,5GB 
+* or 16GB+2,5GB = 18,5GB
