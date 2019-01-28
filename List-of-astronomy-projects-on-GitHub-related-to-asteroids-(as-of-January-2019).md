@@ -26,7 +26,7 @@ detection|&nbsp;|https://github.com/seap-udea/AIsteroid|25|Python|Artificial Int
 &nbsp;|&nbsp;|https://github.com/di/astro-tf|28|Roff, Python|"Detecting Asteroids with TensorFlow<br>Detecting Asteroids with Neural Networks, as presented at PromptWorks on August 23rd, 2016"
 &nbsp;|&nbsp;|https://github.com/WorldOfZero/AsteroidBelt|29|C#|asteroid belt artificially generated artist visualisation
 &nbsp;|&nbsp;|https://github.com/SpaceRocks/AsteroidToday|29|JavaScript|A quick daily view of what Asteroids are passing by the Earth on a Pebble. 
-detection|&nbsp;|https://github.com/MichalZG/AsteroidsPhot|29|Python|Scripts for automatically find, make photometry and create light curve of asteroid from FITS files
+photometry|&nbsp;|https://github.com/MichalZG/AsteroidsPhot|29|Python|Scripts for automatically find, make photometry and create light curve of asteroid from FITS files
 &nbsp;|&nbsp;|https://github.com/motokimura/AsteroidTracker|29|C++|A library to track asteroids, written in C/C++
 &nbsp;|&nbsp;|https://github.com/njsfield/Nearest-Asteroids|31|JavaScript|A JSON based web app to retrieve data from Nasa based on **today's nearest Asteroids from Earth**
 &nbsp;|startup/idea|https://github.com/phwizard/asterotoken|32|&nbsp;|"""Kickstarter for asteroid mining"" "
