@@ -58,3 +58,5 @@ detection|&nbsp;|https://github.com/di/asteroid-detect|40|Python|Proof-of-concep
 &nbsp;|&nbsp;|https://github.com/4xxi/asteroid-families-ml|95|Python|Identify asteroid families using machine-learning
 &nbsp;|&nbsp;|https://github.com/tribou/near-earth-asteroids|96|JavaScript|Near Earth Asteroid Dashboard
 &nbsp;|27-Jan-2019|&nbsp;||&nbsp;|
+
+This page is licensed under Creative Commons-Share Alike
